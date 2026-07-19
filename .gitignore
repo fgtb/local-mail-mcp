@@ -9,3 +9,6 @@ __pycache__/
 # Never commit local relay credentials or edited copies of the setup script
 sasl_passwd
 *.local.sh
+
+# Keep the publishing notes local; don't ship them in the repo
+PUBLISHING.md
