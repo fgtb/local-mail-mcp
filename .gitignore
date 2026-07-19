@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Never commit local relay credentials or edited copies of the setup script
+sasl_passwd
+*.local.sh
